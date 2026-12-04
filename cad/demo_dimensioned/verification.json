@@ -1,0 +1,104 @@
+{
+  "sketches": {
+    "草图1": 3,
+    "草图2": 3
+  },
+  "features_checked": 31,
+  "errors": 0,
+  "warnings": 0,
+  "solid_count": 1,
+  "mass_kg": 0.07688951011992266,
+  "bolt_pcd_mm": [
+    50.000000000000014,
+    50.00000000000001,
+    50.00000000000001,
+    50.0
+  ],
+  "material": "6061-T6 (SS)",
+  "sketch_dimensions": {
+    "草图1": {
+      "constrained_status": 3,
+      "relation_count": 19,
+      "fixed_constraints": 0,
+      "dimension_count": 7,
+      "dimensions": [
+        {
+          "full_name": "D1@草图1@base_mount_flange_dim.Part",
+          "name": "D1",
+          "system_value_si": 0.07,
+          "driven_state": 2,
+          "is_reference": false
+        },
+        {
+          "full_name": "D2@草图1@base_mount_flange_dim.Part",
+          "name": "D2",
+          "system_value_si": 0.018,
+          "driven_state": 2,
+          "is_reference": false
+        },
+        {
+          "full_name": "D3@草图1@base_mount_flange_dim.Part",
+          "name": "D3",
+          "system_value_si": 0.05,
+          "driven_state": 2,
+          "is_reference": false
+        },
+        {
+          "full_name": "D4@草图1@base_mount_flange_dim.Part",
+          "name": "D4",
+          "system_value_si": 0.006,
+          "driven_state": 2,
+          "is_reference": false
+        },
+        {
+          "full_name": "D5@草图1@base_mount_flange_dim.Part",
+          "name": "D5",
+          "system_value_si": 0.006600000000000002,
+          "driven_state": 2,
+          "is_reference": false
+        },
+        {
+          "full_name": "D6@草图1@base_mount_flange_dim.Part",
+          "name": "D6",
+          "system_value_si": 0.7853981633974554,
+          "driven_state": 2,
+          "is_reference": false
+        },
+        {
+          "full_name": "D7@草图1@base_mount_flange_dim.Part",
+          "name": "D7",
+          "system_value_si": 1.5707963267948966,
+          "driven_state": 2,
+          "is_reference": false
+        }
+      ]
+    },
+    "草图2": {
+      "constrained_status": 3,
+      "relation_count": 3,
+      "fixed_constraints": 0,
+      "dimension_count": 2,
+      "dimensions": [
+        {
+          "full_name": "D1@草图2@base_mount_flange_dim.Part",
+          "name": "D1",
+          "system_value_si": 0.03147,
+          "driven_state": 2,
+          "is_reference": false
+        },
+        {
+          "full_name": "D2@草图2@base_mount_flange_dim.Part",
+          "name": "D2",
+          "system_value_si": 0.018,
+          "driven_state": 2,
+          "is_reference": false
+        }
+      ]
+    }
+  },
+  "native_path": "D:\\SW_JUNIOR\\project\\gripper_p2\\cad\\demo_dimensioned\\base_mount_flange_dim.SLDPRT",
+  "screenshots": [
+    "D:\\SW_JUNIOR\\project\\gripper_p2\\cad\\demo_dimensioned\\sketch1_dimensions.png",
+    "D:\\SW_JUNIOR\\project\\gripper_p2\\cad\\demo_dimensioned\\sketch2_dimensions.png"
+  ]
+}

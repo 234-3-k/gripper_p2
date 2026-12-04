@@ -1,0 +1,928 @@
+{
+  "version": "v1",
+  "solidworks_revision": "30.4.0",
+  "native_assembly": "gripper_v1.SLDASM",
+  "assembly_open_warning_code": 0,
+  "assembly_component_count": 40,
+  "unique_part_count": 15,
+  "mate_count": 51,
+  "mesh_settings": {
+    "chord_mm": 0.01,
+    "angle_deg": 3
+  },
+  "parts": {
+    "sync_spur_gear_right": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3,
+        "草图3": 3,
+        "草图4": 3,
+        "草图5": 3
+      },
+      "features_checked": 37,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.04574407174729188,
+      "native": "sync_spur_gear_right.SLDPRT",
+      "bounds_mm": [
+        [
+          -16.947638179508765,
+          -16.94763817950877,
+          -8.6
+        ],
+        [
+          16.94763817950877,
+          16.94763817950858,
+          11.8
+        ]
+      ],
+      "mesh": {
+        "triangles": 5532,
+        "bounds_mm": [
+          [
+            -16.9476375579834,
+            -16.9476375579834,
+            -8.600000381469727
+          ],
+          [
+            16.9476375579834,
+            16.9476375579834,
+            11.800000190734863
+          ]
+        ],
+        "volume_mm3": 5717.727894394138
+      },
+      "volume_mm3": 5718.008968411485,
+      "material": "AISI 304"
+    },
+    "driven_link": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.00961247797694306,
+      "native": "driven_link.SLDPRT",
+      "bounds_mm": [
+        [
+          -6.0,
+          -6.0,
+          0.0
+        ],
+        [
+          62.0,
+          6.000000000000001,
+          5.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 1460,
+        "bounds_mm": [
+          [
+            -6.0,
+            -6.0,
+            0.0
+          ],
+          [
+            62.0,
+            6.0,
+            5.0
+          ]
+        ],
+        "volume_mm3": 3560.3779684161586
+      },
+      "volume_mm3": 3560.177028497431,
+      "material": "6061-T6 (SS)"
+    },
+    "screw_m6": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3,
+        "草图3": 3
+      },
+      "features_checked": 33,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.007774189363206394,
+      "native": "screw_m6.SLDPRT",
+      "bounds_mm": [
+        [
+          -5.0,
+          -5.0,
+          -20.0
+        ],
+        [
+          5.0,
+          5.0,
+          6.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 982,
+        "bounds_mm": [
+          [
+            -5.0,
+            -5.0,
+            -20.0
+          ],
+          [
+            5.0,
+            5.0,
+            6.0
+          ]
+        ],
+        "volume_mm3": 971.3000420351525
+      },
+      "volume_mm3": 971.7736704007991,
+      "material": "AISI 304"
+    },
+    "base_mount_flange": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3
+      },
+      "features_checked": 31,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.07688951011992266,
+      "native": "base_mount_flange.SLDPRT",
+      "bounds_mm": [
+        [
+          -35.0,
+          -35.0,
+          -2.0
+        ],
+        [
+          35.0,
+          35.0,
+          8.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 3964,
+        "bounds_mm": [
+          [
+            -35.0,
+            -35.0,
+            -2.0
+          ],
+          [
+            35.0,
+            35.0,
+            8.0
+          ]
+        ],
+        "volume_mm3": 28467.026128725025
+      },
+      "volume_mm3": 28477.596340712094,
+      "material": "6061-T6 (SS)",
+      "bolt_pcd_mm": [
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ]
+    },
+    "base_housing": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3,
+        "草图3": 3,
+        "草图4": 3,
+        "草图5": 3,
+        "草图6": 3,
+        "草图7": 3,
+        "草图8": 3
+      },
+      "features_checked": 43,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.13965952028666778,
+      "native": "base_housing.SLDPRT",
+      "bounds_mm": [
+        [
+          -33.0,
+          -26.0,
+          8.0
+        ],
+        [
+          33.0,
+          26.0,
+          73.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 9278,
+        "bounds_mm": [
+          [
+            -33.0,
+            -26.0,
+            8.0
+          ],
+          [
+            33.0,
+            26.0,
+            73.0
+          ]
+        ],
+        "volume_mm3": 51727.871725590245
+      },
+      "volume_mm3": 51725.74825432141,
+      "material": "6061-T6 (SS)"
+    },
+    "sync_spur_gear_left": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3,
+        "草图3": 3,
+        "草图4": 3,
+        "草图5": 3
+      },
+      "features_checked": 37,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.04574407174729682,
+      "native": "sync_spur_gear_left.SLDPRT",
+      "bounds_mm": [
+        [
+          -17.0,
+          -16.999999999999996,
+          -8.6
+        ],
+        [
+          17.0,
+          16.999999999999996,
+          11.8
+        ]
+      ],
+      "mesh": {
+        "triangles": 5532,
+        "bounds_mm": [
+          [
+            -16.99671173095703,
+            -16.99671173095703,
+            -8.600000381469727
+          ],
+          [
+            16.99671173095703,
+            16.99671173095703,
+            11.800000190734863
+          ]
+        ],
+        "volume_mm3": 5717.727852314587
+      },
+      "volume_mm3": 5718.008968412102,
+      "material": "AISI 304"
+    },
+    "bearing_688": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.006031857894892403,
+      "native": "bearing_688.SLDPRT",
+      "bounds_mm": [
+        [
+          -8.0,
+          -8.0,
+          0.0
+        ],
+        [
+          8.0,
+          8.0,
+          5.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 960,
+        "bounds_mm": [
+          [
+            -8.0,
+            -8.0,
+            0.0
+          ],
+          [
+            8.0,
+            8.0,
+            5.0
+          ]
+        ],
+        "volume_mm3": 753.637767821472
+      },
+      "volume_mm3": 753.9822368615504,
+      "material": "AISI 304"
+    },
+    "screw_m3": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3,
+        "草图3": 3
+      },
+      "features_checked": 33,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.0009662967574974888,
+      "native": "screw_m3.SLDPRT",
+      "bounds_mm": [
+        [
+          -2.75,
+          -2.75,
+          -8.0
+        ],
+        [
+          2.75,
+          2.75,
+          3.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 982,
+        "bounds_mm": [
+          [
+            -2.75,
+            -2.75,
+            -8.0
+          ],
+          [
+            2.75,
+            2.75,
+            3.0
+          ]
+        ],
+        "volume_mm3": 120.72869592936642
+      },
+      "volume_mm3": 120.7870946871861,
+      "material": "AISI 304"
+    },
+    "servo_body": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3
+      },
+      "features_checked": 31,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.02369091850598024,
+      "native": "servo_body.SLDPRT",
+      "bounds_mm": [
+        [
+          -20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          20.0,
+          0.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 2940,
+        "bounds_mm": [
+          [
+            -20.0,
+            -20.0,
+            -20.0
+          ],
+          [
+            20.0,
+            20.0,
+            0.0
+          ]
+        ],
+        "volume_mm3": 23226.305491371208
+      },
+      "volume_mm3": 23226.390692137487,
+      "material": "ABS"
+    },
+    "servo_output_key": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.0003879793808954287,
+      "native": "servo_output_key.SLDPRT",
+      "bounds_mm": [
+        [
+          -2.3094010767585034,
+          -2.0,
+          0.0
+        ],
+        [
+          2.3094010767585034,
+          2.0,
+          3.5
+        ]
+      ],
+      "mesh": {
+        "triangles": 20,
+        "bounds_mm": [
+          [
+            -2.309401035308838,
+            -2.0,
+            -1.734723475976807e-15
+          ],
+          [
+            2.309401035308838,
+            2.0,
+            3.5
+          ]
+        ],
+        "volume_mm3": 48.4974217414856
+      },
+      "volume_mm3": 48.497422611928585,
+      "material": "AISI 304"
+    },
+    "drive_link": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.00969221159849117,
+      "native": "drive_link.SLDPRT",
+      "bounds_mm": [
+        [
+          -6.0,
+          -6.0,
+          0.0
+        ],
+        [
+          62.0,
+          6.000000000000001,
+          5.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 2428,
+        "bounds_mm": [
+          [
+            -6.0,
+            -6.0,
+            0.0
+          ],
+          [
+            62.0,
+            6.0,
+            5.0
+          ]
+        ],
+        "volume_mm3": 3589.8954519352724
+      },
+      "volume_mm3": 3589.7079994411747,
+      "material": "6061-T6 (SS)"
+    },
+    "pivot_pin": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 30,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.001877363409907701,
+      "native": "pivot_pin.SLDPRT",
+      "bounds_mm": [
+        [
+          -2.5,
+          -2.5,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          12.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 960,
+        "bounds_mm": [
+          [
+            -2.5,
+            -2.5,
+            0.0
+          ],
+          [
+            2.5,
+            2.5,
+            12.0
+          ]
+        ],
+        "volume_mm3": 234.56322372125206
+      },
+      "volume_mm3": 234.6704262384626,
+      "material": "AISI 304"
+    },
+    "pivot_bushing": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.0012580771675083232,
+      "native": "pivot_bushing.SLDPRT",
+      "bounds_mm": [
+        [
+          -4.0,
+          -4.0,
+          0.0
+        ],
+        [
+          4.0,
+          4.0,
+          5.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 960,
+        "bounds_mm": [
+          [
+            -4.0,
+            -4.0,
+            0.0
+          ],
+          [
+            4.0,
+            4.0,
+            5.0
+          ]
+        ],
+        "volume_mm3": 151.50631093960456
+      },
+      "volume_mm3": 151.57556235040036,
+      "material": "锡轴承青铜"
+    },
+    "finger": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3,
+        "草图3": 3
+      },
+      "features_checked": 33,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.04105389770840815,
+      "native": "finger.SLDPRT",
+      "bounds_mm": [
+        [
+          -6.0,
+          -7.0,
+          -11.699999999999998
+        ],
+        [
+          9.0,
+          55.0,
+          11.699999999999998
+        ]
+      ],
+      "mesh": {
+        "triangles": 2992,
+        "bounds_mm": [
+          [
+            -6.0,
+            -7.0,
+            -11.699999809265137
+          ],
+          [
+            9.0,
+            55.0,
+            11.699999809265137
+          ]
+        ],
+        "volume_mm3": 15205.380207831748
+      },
+      "volume_mm3": 15205.147299410424,
+      "material": "6061-T6 (SS)"
+    },
+    "grip_pad": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.0014281344000000003,
+      "native": "grip_pad.SLDPRT",
+      "bounds_mm": [
+        [
+          -8.0,
+          30.15,
+          -11.0
+        ],
+        [
+          -5.3,
+          51.85,
+          11.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 44,
+        "bounds_mm": [
+          [
+            -8.0,
+            30.149999618530273,
+            -11.0
+          ],
+          [
+            -5.299999713897705,
+            51.849998474121094,
+            11.0
+          ]
+        ],
+        "volume_mm3": 1275.1200635719251
+      },
+      "volume_mm3": 1275.1200000000001,
+      "material": "TPU - Elastollan 1185 A 10 U 000"
+    }
+  },
+  "mass_baseline": {
+    "assembly_mass_kg": 0.5253930059228261,
+    "component_sum_kg": 0.525393005922826,
+    "by_part": {
+      "base_mount_flange": {
+        "count": 1,
+        "unit_mass_kg": 0.07688951011992266,
+        "subtotal_kg": 0.07688951011992266
+      },
+      "base_housing": {
+        "count": 1,
+        "unit_mass_kg": 0.13965952028666778,
+        "subtotal_kg": 0.13965952028666778
+      },
+      "servo_body": {
+        "count": 1,
+        "unit_mass_kg": 0.02369091850598024,
+        "subtotal_kg": 0.02369091850598024
+      },
+      "sync_spur_gear_left": {
+        "count": 1,
+        "unit_mass_kg": 0.04574407174729682,
+        "subtotal_kg": 0.04574407174729682
+      },
+      "bearing_688": {
+        "count": 2,
+        "unit_mass_kg": 0.006031857894892403,
+        "subtotal_kg": 0.012063715789784806
+      },
+      "sync_spur_gear_right": {
+        "count": 1,
+        "unit_mass_kg": 0.04574407174729188,
+        "subtotal_kg": 0.04574407174729188
+      },
+      "screw_m6": {
+        "count": 4,
+        "unit_mass_kg": 0.007774189363206394,
+        "subtotal_kg": 0.031096757452825575
+      },
+      "screw_m3": {
+        "count": 8,
+        "unit_mass_kg": 0.0009662967574974888,
+        "subtotal_kg": 0.007730374059979911
+      },
+      "servo_output_key": {
+        "count": 1,
+        "unit_mass_kg": 0.0003879793808954287,
+        "subtotal_kg": 0.0003879793808954287
+      },
+      "drive_link": {
+        "count": 2,
+        "unit_mass_kg": 0.00969221159849117,
+        "subtotal_kg": 0.01938442319698234
+      },
+      "driven_link": {
+        "count": 2,
+        "unit_mass_kg": 0.00961247797694306,
+        "subtotal_kg": 0.01922495595388612
+      },
+      "finger": {
+        "count": 2,
+        "unit_mass_kg": 0.04105389770840815,
+        "subtotal_kg": 0.0821077954168163
+      },
+      "grip_pad": {
+        "count": 2,
+        "unit_mass_kg": 0.0014281344000000003,
+        "subtotal_kg": 0.0028562688000000006
+      },
+      "pivot_bushing": {
+        "count": 6,
+        "unit_mass_kg": 0.0012580771675083232,
+        "subtotal_kg": 0.00754846300504994
+      },
+      "pivot_pin": {
+        "count": 6,
+        "unit_mass_kg": 0.001877363409907701,
+        "subtotal_kg": 0.011264180459446205
+      }
+    }
+  },
+  "configurations": {
+    "Working": {
+      "drive_angle_deg": 12.373625116188558,
+      "native_link_angle_deg": {
+        "left": -12.37362511618856,
+        "right": 12.37362511618856
+      },
+      "target_gap_mm": 40.0,
+      "measured_gap_mm": 40.0,
+      "overall_height_mm": 159.69917732470935,
+      "features_checked": 115,
+      "mates_checked": 51,
+      "component_constraint_status": {
+        "sync_spur_gear_right": 3,
+        "driven_link_left": 3,
+        "flange_screw_1": 3,
+        "flange_screw_3": 3,
+        "base_mount_flange": 3,
+        "base_housing": 3,
+        "sync_spur_gear_left": 3,
+        "bearing_688_right": 3,
+        "flange_screw_4": 3,
+        "servo_screw_2": 3,
+        "flange_screw_2": 3,
+        "servo_screw_3": 3,
+        "bearing_688_left": 3,
+        "servo": 3,
+        "servo_screw_1": 3,
+        "servo_screw_4": 3,
+        "servo_output_key": 3,
+        "drive_link_left": 3,
+        "pivot_pin_right_follower_tip": 3,
+        "gear_screw_left_1": 3,
+        "pivot_bushing_left_follower_base": 3,
+        "gear_screw_right_1": 3,
+        "finger_right": 3,
+        "pivot_bushing_right_drive_tip": 3,
+        "finger_left": 3,
+        "pivot_bushing_left_follower_tip": 3,
+        "pivot_pin_right_follower_base": 3,
+        "pivot_bushing_right_follower_tip": 3,
+        "gear_screw_left_2": 3,
+        "pivot_pin_left_follower_base": 3,
+        "pivot_pin_left_drive_tip": 3,
+        "grip_pad_left": 3,
+        "grip_pad_right": 3,
+        "pivot_pin_right_drive_tip": 3,
+        "drive_link_right": 3,
+        "pivot_pin_left_follower_tip": 3,
+        "pivot_bushing_left_drive_tip": 3,
+        "driven_link_right": 3,
+        "pivot_bushing_right_follower_base": 3,
+        "gear_screw_right_2": 3
+      },
+      "rebuild_status": 0,
+      "errors": 0,
+      "warnings": 0,
+      "interferences": [],
+      "interference_count": 0
+    },
+    "Closed": {
+      "drive_angle_deg": -8.21321070173819,
+      "native_link_angle_deg": {
+        "left": 8.21321070173822,
+        "right": -8.213210701738205
+      },
+      "target_gap_mm": 0,
+      "measured_gap_mm": 0.0,
+      "overall_height_mm": 160.42562584220406,
+      "features_checked": 115,
+      "mates_checked": 51,
+      "component_constraint_status": {
+        "base_mount_flange": 3,
+        "sync_spur_gear_left": 3,
+        "base_housing": 3,
+        "servo": 3,
+        "bearing_688_left": 3,
+        "sync_spur_gear_right": 3,
+        "bearing_688_right": 3,
+        "flange_screw_1": 3,
+        "flange_screw_2": 3,
+        "flange_screw_3": 3,
+        "gear_screw_left_2": 3,
+        "driven_link_left": 3,
+        "pivot_pin_right_drive_tip": 3,
+        "pivot_bushing_right_follower_base": 3,
+        "pivot_bushing_right_follower_tip": 3,
+        "servo_screw_2": 3,
+        "finger_left": 3,
+        "gear_screw_left_1": 3,
+        "drive_link_left": 3,
+        "servo_screw_1": 3,
+        "servo_screw_3": 3,
+        "pivot_bushing_left_follower_tip": 3,
+        "pivot_pin_left_follower_tip": 3,
+        "driven_link_right": 3,
+        "flange_screw_4": 3,
+        "pivot_bushing_left_drive_tip": 3,
+        "pivot_pin_left_follower_base": 3,
+        "servo_output_key": 3,
+        "servo_screw_4": 3,
+        "grip_pad_left": 3,
+        "pivot_pin_left_drive_tip": 3,
+        "drive_link_right": 3,
+        "pivot_bushing_left_follower_base": 3,
+        "finger_right": 3,
+        "grip_pad_right": 3,
+        "pivot_bushing_right_drive_tip": 3,
+        "pivot_pin_right_follower_base": 3,
+        "gear_screw_right_1": 3,
+        "gear_screw_right_2": 3,
+        "pivot_pin_right_follower_tip": 3
+      },
+      "rebuild_status": 0,
+      "errors": 0,
+      "warnings": 0,
+      "interferences": [],
+      "interference_count": 0
+    },
+    "Open": {
+      "drive_angle_deg": 34.84990457904648,
+      "native_link_angle_deg": {
+        "left": -34.84990457904649,
+        "right": 34.84990457904651
+      },
+      "target_gap_mm": 80,
+      "measured_gap_mm": 80.0,
+      "overall_height_mm": 150.95650117230423,
+      "features_checked": 115,
+      "mates_checked": 51,
+      "component_constraint_status": {
+        "servo": 3,
+        "base_mount_flange": 3,
+        "base_housing": 3,
+        "sync_spur_gear_left": 3,
+        "bearing_688_left": 3,
+        "sync_spur_gear_right": 3,
+        "bearing_688_right": 3,
+        "flange_screw_2": 3,
+        "flange_screw_4": 3,
+        "servo_screw_2": 3,
+        "servo_screw_3": 3,
+        "flange_screw_3": 3,
+        "servo_screw_1": 3,
+        "servo_screw_4": 3,
+        "servo_output_key": 3,
+        "drive_link_left": 3,
+        "driven_link_left": 3,
+        "flange_screw_1": 3,
+        "pivot_pin_right_drive_tip": 3,
+        "pivot_bushing_right_follower_base": 3,
+        "pivot_pin_right_follower_base": 3,
+        "pivot_pin_left_follower_base": 3,
+        "gear_screw_right_1": 3,
+        "finger_left": 3,
+        "pivot_bushing_left_follower_tip": 3,
+        "drive_link_right": 3,
+        "driven_link_right": 3,
+        "grip_pad_left": 3,
+        "pivot_bushing_left_drive_tip": 3,
+        "pivot_bushing_left_follower_base": 3,
+        "finger_right": 3,
+        "pivot_pin_left_drive_tip": 3,
+        "pivot_bushing_right_drive_tip": 3,
+        "pivot_pin_left_follower_tip": 3,
+        "gear_screw_left_2": 3,
+        "grip_pad_right": 3,
+        "gear_screw_left_1": 3,
+        "pivot_bushing_right_follower_tip": 3,
+        "pivot_pin_right_follower_tip": 3,
+        "gear_screw_right_2": 3
+      },
+      "rebuild_status": 0,
+      "errors": 0,
+      "warnings": 0,
+      "interferences": [],
+      "interference_count": 0
+    }
+  },
+  "flange_interface": {
+    "standard": "ISO 9409-1-50-4-M6",
+    "bolt_pcd_mm": [
+      50.0,
+      50.0,
+      50.0,
+      50.0
+    ]
+  }
+}

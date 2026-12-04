@@ -1,0 +1,422 @@
+{
+  "visual_style": "minimalist_light_gray_studio",
+  "render": {
+    "resolution": [1920, 1080],
+    "samples": 128,
+    "adaptive_threshold": 0.015,
+    "device_preference": ["OPTIX", "CUDA", "CPU"],
+    "denoiser_preference": ["OPTIX", "OPENIMAGEDENOISE"],
+    "max_bounces": 8,
+    "diffuse_bounces": 4,
+    "glossy_bounces": 4,
+    "transmission_bounces": 8,
+    "transparent_max_bounces": 12,
+    "color_management": {
+      "view_transform": "AgX",
+      "look_candidates": [
+        "AgX - Medium High Contrast",
+        "Medium High Contrast",
+        "AgX - Punchy",
+        "High Contrast",
+        "None"
+      ],
+      "exposure": -0.22
+    }
+  },
+  "studio": {
+    "cyclorama": {
+      "flat_radius_m": 0.95,
+      "back_height_m": 1.6,
+      "curve_radius_m": 0.65,
+      "curve_segments": 24,
+      "radial_segments": 64,
+      "floor_offset_m": -0.0002,
+      "color": [0.85, 0.87, 0.89],
+      "roughness": 0.90,
+      "specular_ior_level": 0.06
+    },
+    "world": {
+      "color_top": [0.90, 0.92, 0.94],
+      "color_horizon": [0.82, 0.84, 0.87],
+      "color_bottom": [0.62, 0.65, 0.68],
+      "strength": 0.34
+    },
+    "lights": [
+      {
+        "name": "KeyLight",
+        "type": "AREA",
+        "shape": "RECTANGLE",
+        "location_m": [0.42, 0.46, 0.46],
+        "target_m": [0.0, 0.0, 0.08],
+        "size_x_m": 0.45,
+        "size_y_m": 0.35,
+        "color": [1.0, 0.985, 0.96],
+        "energy": 4.2
+      },
+      {
+        "name": "FillLight",
+        "type": "AREA",
+        "shape": "RECTANGLE",
+        "location_m": [-0.52, 0.34, 0.28],
+        "target_m": [0.0, 0.0, 0.08],
+        "size_x_m": 0.65,
+        "size_y_m": 0.50,
+        "color": [0.92, 0.96, 1.0],
+        "energy": 2.2
+      },
+      {
+        "name": "RimLight",
+        "type": "AREA",
+        "shape": "RECTANGLE",
+        "location_m": [-0.24, -0.48, 0.40],
+        "target_m": [0.0, 0.0, 0.08],
+        "size_x_m": 0.48,
+        "size_y_m": 0.20,
+        "color": [0.95, 0.98, 1.0],
+        "energy": 4.5
+      },
+      {
+        "name": "TopSoftbox",
+        "type": "AREA",
+        "shape": "RECTANGLE",
+        "location_m": [0.04, 0.08, 0.60],
+        "target_m": [0.0, 0.0, 0.08],
+        "size_x_m": 0.55,
+        "size_y_m": 0.55,
+        "color": [1.0, 1.0, 1.0],
+        "energy": 1.6
+      },
+      {
+        "name": "BackdropWash",
+        "type": "AREA",
+        "shape": "RECTANGLE",
+        "location_m": [0.0, 0.35, 0.95],
+        "target_m": [-0.45, -0.95, 0.30],
+        "size_x_m": 1.40,
+        "size_y_m": 0.80,
+        "color": [0.97, 0.985, 1.0],
+        "energy": 22.0
+      }
+    ]
+  },
+  "materials": {
+    "喷砂银铝": {
+      "type": "pbr",
+      "base_color": [0.73, 0.75, 0.78],
+      "metallic": 0.93,
+      "roughness": 0.28,
+      "specular_ior_level": 0.5,
+      "anisotropic": 0.0,
+      "bevel_radius_m": 0.0002,
+      "bevel_samples": 4,
+      "noise_scale": 2200.0,
+      "noise_detail": 6.0,
+      "noise_vector_scale": [1.0, 1.0, 1.0],
+      "bump_strength": 0.025,
+      "bump_distance": 0.0001
+    },
+    "枪灰阳极铝": {
+      "type": "pbr",
+      "base_color": [0.15, 0.17, 0.20],
+      "metallic": 0.92,
+      "roughness": 0.30,
+      "specular_ior_level": 0.5,
+      "anisotropic": 0.0,
+      "bevel_radius_m": 0.0002,
+      "bevel_samples": 4,
+      "noise_scale": 2000.0,
+      "noise_detail": 6.0,
+      "noise_vector_scale": [1.0, 1.0, 1.0],
+      "bump_strength": 0.025,
+      "bump_distance": 0.0001
+    },
+    "拉丝钢": {
+      "type": "pbr",
+      "base_color": [0.54, 0.57, 0.61],
+      "metallic": 1.0,
+      "roughness": 0.22,
+      "specular_ior_level": 0.5,
+      "anisotropic": 0.45,
+      "bevel_radius_m": 0.00015,
+      "bevel_samples": 4,
+      "noise_scale": 1400.0,
+      "noise_detail": 5.0,
+      "noise_vector_scale": [1.0, 1.0, 12.0],
+      "bump_strength": 0.02,
+      "bump_distance": 0.00008
+    },
+    "黄铜": {
+      "type": "pbr",
+      "base_color": [0.78, 0.56, 0.25],
+      "metallic": 0.96,
+      "roughness": 0.24,
+      "specular_ior_level": 0.5,
+      "anisotropic": 0.15,
+      "bevel_radius_m": 0.00015,
+      "bevel_samples": 4,
+      "noise_scale": 1800.0,
+      "noise_detail": 4.0,
+      "noise_vector_scale": [1.0, 1.0, 6.0],
+      "bump_strength": 0.015,
+      "bump_distance": 0.00008
+    },
+    "哑光黑胶": {
+      "type": "pbr",
+      "base_color": [0.028, 0.030, 0.034],
+      "metallic": 0.0,
+      "roughness": 0.58,
+      "specular_ior_level": 0.35,
+      "anisotropic": 0.0,
+      "bevel_radius_m": 0.00015,
+      "bevel_samples": 3,
+      "noise_scale": 1600.0,
+      "noise_detail": 6.0,
+      "noise_vector_scale": [1.0, 1.0, 1.0],
+      "bump_strength": 0.03,
+      "bump_distance": 0.00012
+    },
+    "ghost_housing": {
+      "type": "ghost",
+      "transparent_color": [0.96, 0.98, 1.0],
+      "shell_color": [0.35, 0.48, 0.64],
+      "shell_roughness": 0.08,
+      "shell_coat_weight": 0.65,
+      "shell_coat_roughness": 0.04,
+      "fresnel_blend": 0.28,
+      "base_opacity": 0.12,
+      "edge_opacity_boost": 0.68
+    }
+  },
+  "explode": {
+    "base_housing": [0.0, 0.0, 0.0],
+    "base_mount_flange": [0.0, 0.0, -28.0],
+    "flange_screw_1": [8.0, 8.0, -48.0],
+    "flange_screw_2": [-8.0, 8.0, -48.0],
+    "flange_screw_3": [-8.0, -8.0, -48.0],
+    "flange_screw_4": [8.0, -8.0, -48.0],
+    "servo": [0.0, -46.0, 0.0],
+    "servo_screw_1": [0.0, -68.0, 0.0],
+    "servo_screw_2": [0.0, -68.0, 0.0],
+    "servo_screw_3": [0.0, -68.0, 0.0],
+    "servo_screw_4": [0.0, -68.0, 0.0],
+    "servo_output_key": [0.0, -24.0, 0.0],
+    "bearing_688_left": [-16.0, -24.0, 0.0],
+    "bearing_688_right": [16.0, -24.0, 0.0],
+    "sync_spur_gear_left": [-14.0, 22.0, 0.0],
+    "sync_spur_gear_right": [14.0, 22.0, 0.0],
+    "drive_link_left": [-44.0, 24.0, 18.0],
+    "drive_link_right": [44.0, 24.0, 18.0],
+    "gear_screw_left_1": [-44.0, 44.0, 18.0],
+    "gear_screw_left_2": [-44.0, 44.0, 18.0],
+    "gear_screw_right_1": [44.0, 44.0, 18.0],
+    "gear_screw_right_2": [44.0, 44.0, 18.0],
+    "driven_link_left": [-60.0, 40.0, 32.0],
+    "driven_link_right": [60.0, 40.0, 32.0],
+    "pivot_bushing_left_follower_base": [-44.0, 36.0, 24.0],
+    "pivot_bushing_right_follower_base": [44.0, 36.0, 24.0],
+    "pivot_pin_left_follower_base": [-44.0, 62.0, 24.0],
+    "pivot_pin_right_follower_base": [44.0, 62.0, 24.0],
+    "pivot_bushing_left_drive_tip": [-64.0, 24.0, 36.0],
+    "pivot_bushing_right_drive_tip": [64.0, 24.0, 36.0],
+    "pivot_pin_left_drive_tip": [-64.0, 8.0, 36.0],
+    "pivot_pin_right_drive_tip": [64.0, 8.0, 36.0],
+    "pivot_bushing_left_follower_tip": [-68.0, 40.0, 46.0],
+    "pivot_bushing_right_follower_tip": [68.0, 40.0, 46.0],
+    "pivot_pin_left_follower_tip": [-68.0, 60.0, 46.0],
+    "pivot_pin_right_follower_tip": [68.0, 60.0, 46.0],
+    "finger_left": [-82.0, 30.0, 54.0],
+    "finger_right": [82.0, 30.0, 54.0],
+    "grip_pad_left": [-58.0, 30.0, 54.0],
+    "grip_pad_right": [58.0, 30.0, 54.0]
+  },
+  "shots": {
+    "hero": {
+      "label": "主视角棚拍图",
+      "filename_template": "{version}_hero.png",
+      "explode_factor": 0.0,
+      "translucent_part_ids": [],
+      "camera": {
+        "location_m": [0.395, 0.640, 0.348],
+        "target_m": [0.0, 0.002, 0.077],
+        "lens_mm": 85.0,
+        "use_dof": false,
+        "fstop": 8.0
+      }
+    },
+    "exploded": {
+      "label": "爆炸装配图",
+      "filename_template": "{version}_exploded.png",
+      "explode_factor": 1.0,
+      "translucent_part_ids": [],
+      "camera": {
+        "location_m": [0.560, 0.800, 0.450],
+        "target_m": [0.0, 0.005, 0.078],
+        "lens_mm": 70.0,
+        "use_dof": false,
+        "fstop": 11.0
+      }
+    },
+    "xray_gears": {
+      "label": "半透明壳体透视内部同步双齿轮图",
+      "filename_template": "{version}_xray_gears.png",
+      "explode_factor": 0.0,
+      "translucent_part_ids": ["base_housing"],
+      "camera": {
+        "location_m": [0.195, 0.435, 0.210],
+        "target_m": [0.0, 0.0, 0.046],
+        "lens_mm": 85.0,
+        "use_dof": false,
+        "fstop": 8.0
+      }
+    }
+  },
+  "animation": {
+    "fps": 30,
+    "total_frames": 420,
+    "resolution": [1920, 1080],
+    "samples": 64,
+    "adaptive_threshold": 0.02,
+    "use_persistent_data": true,
+    "smoke": {
+      "resolution": [640, 360],
+      "samples": 16,
+      "frame_step": 3
+    },
+    "explode_lift_mm": 52.0,
+    "xray_part_ids": ["base_housing"],
+    "cameras": {
+      "hero": {
+        "location_m": [0.395, 0.640, 0.348],
+        "target_m": [0.0, 0.002, 0.077],
+        "lens_mm": 85.0,
+        "use_dof": false,
+        "fstop": 8.0
+      },
+      "linkage_closeup": {
+        "location_m": [0.365, 0.605, 0.325],
+        "target_m": [0.0, 0.002, 0.082],
+        "lens_mm": 78.0,
+        "use_dof": false,
+        "fstop": 8.0
+      },
+      "exploded_lifted": {
+        "location_m": [0.620, 0.890, 0.550],
+        "target_m": [0.0, 0.005, 0.125],
+        "lens_mm": 64.0,
+        "use_dof": false,
+        "fstop": 11.0
+      }
+    },
+    "timeline": {
+      "turntable": {
+        "start_frame": 1,
+        "end_frame": 120,
+        "yaw_start_deg": 0.0,
+        "yaw_end_deg": 360.0
+      },
+      "gripping": {
+        "start_frame": 121,
+        "end_frame": 255,
+        "open_end_frame": 160,
+        "close_end_frame": 215,
+        "cam_blend_end_frame": 145,
+        "xray_fade_in": [132, 150],
+        "xray_fade_out": [235, 252]
+      },
+      "explode": {
+        "start_frame": 256,
+        "end_frame": 420,
+        "expand_end_frame": 315,
+        "hold_end_frame": 355,
+        "reassemble_end_frame": 410,
+        "hold_yaw_peak_deg": 12.0
+      }
+    }
+  },
+  "flow_keyframes": [
+    {
+      "id": "hero_working",
+      "filename": "{version}_flow_hero_working.png",
+      "label": "标准工作位主视角（40mm 中位）",
+      "configuration": "Working",
+      "camera": "hero",
+      "yaw_deg": 0.0,
+      "explode_factor": 0.0,
+      "xray": false,
+      "lift_mm": 0.0,
+      "fix_floor_to_assembled": false
+    },
+    {
+      "id": "hero_open",
+      "filename": "{version}_flow_hero_open.png",
+      "label": "同机位最大张开位（80mm）",
+      "configuration": "Open",
+      "camera": "hero",
+      "yaw_deg": 0.0,
+      "explode_factor": 0.0,
+      "xray": false,
+      "lift_mm": 0.0,
+      "fix_floor_to_assembled": false
+    },
+    {
+      "id": "hero_closed",
+      "filename": "{version}_flow_hero_closed.png",
+      "label": "同机位完全闭合位（0mm）",
+      "configuration": "Closed",
+      "camera": "hero",
+      "yaw_deg": 0.0,
+      "explode_factor": 0.0,
+      "xray": false,
+      "lift_mm": 0.0,
+      "fix_floor_to_assembled": false
+    },
+    {
+      "id": "hero_back",
+      "filename": "{version}_flow_hero_back.png",
+      "label": "同机位转盘 180° 背面视角",
+      "configuration": "Working",
+      "camera": "hero",
+      "yaw_deg": 180.0,
+      "explode_factor": 0.0,
+      "xray": false,
+      "lift_mm": 0.0,
+      "fix_floor_to_assembled": false
+    },
+    {
+      "id": "xray_same_cam",
+      "filename": "{version}_flow_xray_same_cam.png",
+      "label": "同机位半透明壳体 X-Ray 双齿轮图",
+      "configuration": "Working",
+      "camera": "hero",
+      "yaw_deg": 0.0,
+      "explode_factor": 0.0,
+      "xray": true,
+      "lift_mm": 0.0,
+      "fix_floor_to_assembled": false
+    },
+    {
+      "id": "explode_start",
+      "filename": "{version}_flow_explode_start.png",
+      "label": "爆炸起点同机位合拢态（64mm 镜头）",
+      "configuration": "Working",
+      "camera": "exploded_lifted",
+      "yaw_deg": 0.0,
+      "explode_factor": 0.0,
+      "xray": false,
+      "lift_mm": 0.0,
+      "fix_floor_to_assembled": true
+    },
+    {
+      "id": "explode_end",
+      "filename": "{version}_flow_explode_end.png",
+      "label": "爆炸终点同机位展开态（悬空 +52mm）",
+      "configuration": "Working",
+      "camera": "exploded_lifted",
+      "yaw_deg": 0.0,
+      "explode_factor": 1.0,
+      "xray": false,
+      "lift_mm": 52.0,
+      "fix_floor_to_assembled": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[StartTime]
+drive_link_v1_fea-静应力分析 1.MFC=3s
+[SolverState]
+drive_link_v1_fea-静应力分析 1.MFC=2
+[MainFrame]
+drive_link_v1_fea-静应力分析 1.MFC=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPBKCAAAAAMKBAAAAAJAEAAAAAPHCAAAAA
+[ShowMin]
+drive_link_v1_fea-静应力分析 1.MFC=No
+[SolverType]
+drive_link_v1_fea-静应力分析 1.MFC=线性分析
+[StudyType]
+drive_link_v1_fea-静应力分析 1.MFC=0
+[StudyName]
+drive_link_v1_fea-静应力分析 1.MFC=静应力分析 1
+[Solver]
+drive_link_v1_fea-静应力分析 1.MFC=Iterative

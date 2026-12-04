@@ -1,0 +1,159 @@
+{
+  "version": "v2",
+  "manifest": "D:\\SW_JUNIOR\\project\\gripper_p2\\export\\v2\\manifest.json",
+  "params": "D:\\SW_JUNIOR\\project\\gripper_p2\\params\\v2\\baseline.json",
+  "config": "D:\\SW_JUNIOR\\project\\gripper_p2\\blender\\render_config.json",
+  "manifest_part_count": 40,
+  "loaded_part_count": 40,
+  "missing_parts": [],
+  "cycles": {
+    "blender_version": "4.5.9 LTS",
+    "engine": "CYCLES",
+    "active_backend": "OPTIX",
+    "active_devices": [
+      "NVIDIA GeForce RTX 4060 Laptop GPU"
+    ],
+    "denoiser": "OPTIX",
+    "samples": 128,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "material_audit": {
+    "audited_part_count": 40,
+    "missing_material_parts": [],
+    "pink_texture_issues": [],
+    "unmapped_classes": []
+  },
+  "keyframes": [
+    {
+      "id": "hero_working",
+      "label": "标准工作位主视角（40mm 中位）",
+      "configuration": "Working",
+      "camera": "hero",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\flow_keyframes\\v2_flow_hero_working.png",
+      "bytes": 1918705,
+      "elapsed_s": 9.78,
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.87311,
+        "std_luma": 0.10107,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "id": "hero_open",
+      "label": "同机位最大张开位（80mm）",
+      "configuration": "Open",
+      "camera": "hero",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\flow_keyframes\\v2_flow_hero_open.png",
+      "bytes": 1912789,
+      "elapsed_s": 8.88,
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.87321,
+        "std_luma": 0.0998,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "id": "hero_closed",
+      "label": "同机位完全闭合位（0mm）",
+      "configuration": "Closed",
+      "camera": "hero",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\flow_keyframes\\v2_flow_hero_closed.png",
+      "bytes": 1903850,
+      "elapsed_s": 8.74,
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.87624,
+        "std_luma": 0.09562,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "id": "hero_back",
+      "label": "同机位转盘 180° 背面视角",
+      "configuration": "Working",
+      "camera": "hero",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\flow_keyframes\\v2_flow_hero_back.png",
+      "bytes": 1919208,
+      "elapsed_s": 8.72,
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.86298,
+        "std_luma": 0.12461,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "id": "xray_same_cam",
+      "label": "同机位半透明壳体 X-Ray 双齿轮图",
+      "configuration": "Working",
+      "camera": "hero",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\flow_keyframes\\v2_flow_xray_same_cam.png",
+      "bytes": 1945343,
+      "elapsed_s": 9.4,
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.87068,
+        "std_luma": 0.10265,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "id": "explode_start",
+      "label": "爆炸起点同机位合拢态（70mm 镜头）",
+      "configuration": "Working",
+      "camera": "exploded_lifted",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\flow_keyframes\\v2_flow_explode_start.png",
+      "bytes": 1864530,
+      "elapsed_s": 8.44,
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.86858,
+        "std_luma": 0.06276,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "id": "explode_end",
+      "label": "爆炸终点同机位展开态（悬空 +52mm）",
+      "configuration": "Working",
+      "camera": "exploded_lifted",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\flow_keyframes\\v2_flow_explode_end.png",
+      "bytes": 1923726,
+      "elapsed_s": 8.61,
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.86436,
+        "std_luma": 0.07421,
+        "pink_pixels": 0
+      }
+    }
+  ]
+}

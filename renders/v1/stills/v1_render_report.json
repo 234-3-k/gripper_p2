@@ -1,0 +1,89 @@
+{
+  "version": "v1",
+  "configuration": "Working",
+  "manifest": "D:\\SW_JUNIOR\\project\\gripper_p2\\export\\v1\\manifest.json",
+  "config": "D:\\SW_JUNIOR\\project\\gripper_p2\\blender\\render_config.json",
+  "manifest_part_count": 40,
+  "loaded_part_count": 40,
+  "missing_parts": [],
+  "cycles": {
+    "blender_version": "4.5.9 LTS",
+    "engine": "CYCLES",
+    "active_backend": "OPTIX",
+    "active_devices": [
+      "NVIDIA GeForce RTX 4060 Laptop GPU"
+    ],
+    "denoiser": "OPTIX",
+    "samples": 128,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "material_audit": {
+    "audited_part_count": 40,
+    "missing_material_parts": [],
+    "pink_texture_issues": [],
+    "unmapped_classes": []
+  },
+  "shots": [
+    {
+      "shot": "hero",
+      "label": "主视角棚拍图",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v1\\stills\\v1_hero.png",
+      "bytes": 1872593,
+      "elapsed_s": 9.78,
+      "explode_factor": 0.0,
+      "translucent_part_ids": [],
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.87436,
+        "std_luma": 0.0934,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "shot": "exploded",
+      "label": "爆炸装配图",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v1\\stills\\v1_exploded.png",
+      "bytes": 1972801,
+      "elapsed_s": 9.66,
+      "explode_factor": 1.0,
+      "translucent_part_ids": [],
+      "floor_z_m": -0.0522,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.85893,
+        "std_luma": 0.08471,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "shot": "xray_gears",
+      "label": "半透明壳体透视内部同步双齿轮图",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v1\\stills\\v1_xray_gears.png",
+      "bytes": 1980594,
+      "elapsed_s": 11.79,
+      "explode_factor": 0.0,
+      "translucent_part_ids": [
+        "base_housing"
+      ],
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 1920,
+        "height": 1080,
+        "sampled_pixels": 50576,
+        "mean_luma": 0.86816,
+        "std_luma": 0.096,
+        "pink_pixels": 0
+      }
+    }
+  ]
+}

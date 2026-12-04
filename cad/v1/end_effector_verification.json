@@ -1,0 +1,329 @@
+{
+  "parts": {
+    "finger": {
+      "sketches": {
+        "草图1": 3,
+        "草图2": 3,
+        "草图3": 3
+      },
+      "features_checked": 33,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.04105389770840815,
+      "hinge_bores_local_mm": [
+        [
+          0.0,
+          0.0,
+          5.0,
+          0.8
+        ],
+        [
+          0.0,
+          0.0,
+          5.0,
+          6.1
+        ],
+        [
+          0.0,
+          0.0,
+          5.0,
+          6.1
+        ],
+        [
+          0.0,
+          18.0,
+          5.0,
+          0.8
+        ],
+        [
+          0.0,
+          18.0,
+          5.0,
+          6.1
+        ],
+        [
+          0.0,
+          18.0,
+          5.0,
+          6.1
+        ]
+      ],
+      "pivot_pitch_mm": 18,
+      "fork_width_mm": 5.2,
+      "fork_top_mm": 28.485281374238568,
+      "fork_web_mm": 0.7999999999999998,
+      "pad_seat_area_mm2": 514.8,
+      "pad_seat_x_mm": -5.2,
+      "pad_stop_heights_mm": [
+        30,
+        52
+      ],
+      "material": "6061-T6 (SS)",
+      "density_kg_m3": 2700.0,
+      "bounds_mm": [
+        [
+          -6.0,
+          -7.0,
+          -11.7
+        ],
+        [
+          9.0,
+          55.0,
+          11.7
+        ]
+      ],
+      "mesh": {
+        "triangles": 2992,
+        "bounds_mm": [
+          [
+            -6.0,
+            -7.0,
+            -11.699999809265137
+          ],
+          [
+            9.0,
+            55.0,
+            11.699999809265137
+          ]
+        ]
+      }
+    },
+    "grip_pad": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.0014281344000000003,
+      "contact_plane_x_mm": -8.0,
+      "contact_area_mm2": 424.5999999999998,
+      "groove_count": 2,
+      "material": "TPU - Elastollan 1185 A 10 U 000",
+      "density_kg_m3": 1120.0,
+      "bounds_mm": [
+        [
+          -8.0,
+          30.15,
+          -11.0
+        ],
+        [
+          -5.3,
+          51.85,
+          11.0
+        ]
+      ],
+      "mesh": {
+        "triangles": 44,
+        "bounds_mm": [
+          [
+            -8.0,
+            30.149999618530273,
+            -11.0
+          ],
+          [
+            -5.299999713897705,
+            51.849998474121094,
+            11.0
+          ]
+        ]
+      }
+    }
+  },
+  "kinematics": {
+    "gear_center_distance_mm": 32,
+    "poses": [
+      {
+        "angle_deg": -8.21321070173819,
+        "gap_mm": -0.0,
+        "overall_height_mm": 160.42562584220406,
+        "sides": [
+          {
+            "pins_xz_mm": [
+              [
+                -16.0,
+                48
+              ],
+              [
+                -16.0,
+                66
+              ],
+              [
+                -7.999999999999998,
+                103.42562584220407
+              ],
+              [
+                -7.999999999999998,
+                121.42562584220407
+              ]
+            ],
+            "pad_x_mm": 1.7763568394002505e-15
+          },
+          {
+            "pins_xz_mm": [
+              [
+                16.0,
+                48
+              ],
+              [
+                16.0,
+                66
+              ],
+              [
+                7.999999999999998,
+                103.42562584220407
+              ],
+              [
+                7.999999999999998,
+                121.42562584220407
+              ]
+            ],
+            "pad_x_mm": -1.7763568394002505e-15
+          }
+        ],
+        "native_pad_gap_mm": 0.0
+      },
+      {
+        "angle_deg": 0,
+        "gap_mm": 16.0,
+        "overall_height_mm": 161.0,
+        "sides": [
+          {
+            "pins_xz_mm": [
+              [
+                -16.0,
+                48
+              ],
+              [
+                -16.0,
+                66
+              ],
+              [
+                -16.0,
+                104.0
+              ],
+              [
+                -16.0,
+                122.0
+              ]
+            ],
+            "pad_x_mm": -8.0
+          },
+          {
+            "pins_xz_mm": [
+              [
+                16.0,
+                48
+              ],
+              [
+                16.0,
+                66
+              ],
+              [
+                16.0,
+                104.0
+              ],
+              [
+                16.0,
+                122.0
+              ]
+            ],
+            "pad_x_mm": 8.0
+          }
+        ],
+        "native_pad_gap_mm": 16.0
+      },
+      {
+        "angle_deg": 34.84990457904648,
+        "gap_mm": 80.0,
+        "overall_height_mm": 150.95650117230423,
+        "sides": [
+          {
+            "pins_xz_mm": [
+              [
+                -16.0,
+                48
+              ],
+              [
+                -16.0,
+                66
+              ],
+              [
+                -48.0,
+                93.95650117230423
+              ],
+              [
+                -48.0,
+                111.95650117230423
+              ]
+            ],
+            "pad_x_mm": -40.0
+          },
+          {
+            "pins_xz_mm": [
+              [
+                16.0,
+                48
+              ],
+              [
+                16.0,
+                66
+              ],
+              [
+                48.0,
+                93.95650117230423
+              ],
+              [
+                48.0,
+                111.95650117230423
+              ]
+            ],
+            "pad_x_mm": 40.0
+          }
+        ],
+        "native_pad_gap_mm": 80.0
+      }
+    ],
+    "frame": "XZ, Z=0 at robot mounting face"
+  },
+  "pockets_enabled": false,
+  "pocket_envelope": {
+    "z_above_upper_pin_mm": [
+      14,
+      31
+    ],
+    "width_mm": 14,
+    "depth_from_outer_face_mm": 4
+  },
+  "pivot_axial_stack": {
+    "finger_center_assembly_y_mm": 9.5,
+    "link_mating_faces_assembly_y_mm": [
+      4,
+      10
+    ],
+    "slot_side_clearance_mm": 0.1,
+    "pin_y_spans_mm": [
+      [
+        -2.1999999999999993,
+        9.8
+      ],
+      [
+        9.2,
+        21.2
+      ]
+    ],
+    "pin_order": [
+      "lower drive link",
+      "upper driven link"
+    ]
+  },
+  "solidworks_revision": "30.4.0",
+  "mesh_settings": {
+    "chord_mm": 0.01,
+    "angle_deg": 3
+  },
+  "pad_material_reference": "https://download.basf.com/p1/8a8081ec96f843480197313c49910473/en/Elastollan%25C2%25AE_E_1185_A_10U000#page=1",
+  "frame": "Local X points out of right finger, local Y is height, local Z follows the pin axis"
+}

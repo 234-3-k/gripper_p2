@@ -1,0 +1,316 @@
+{
+  "version": "v2",
+  "design_basis": "V1 FEA (finger FOS=73.87/3.72 MPa, drive_link FOS=4.82/57.02 MPa) + V2 CNC lightweight industrial concept",
+  "interface": {
+    "flange_standard": "ISO 9409-1-50-4-M6",
+    "reference": "https://www.universal-robots.com/media/1828411/ur-product-factsheets-ur10e-06_2023-en-version-5-1-4-3.pdf",
+    "pcd_mm": 50,
+    "bolt_count": 4,
+    "bolt_phase_deg": 45,
+    "clearance_d_mm": 6.6,
+    "pin_d_mm": 6,
+    "pin_phase_deg": 90,
+    "pilot_d_mm": 31.47,
+    "pilot_height_mm": 2,
+    "bore_d_mm": 18,
+    "outer_d_mm": 70,
+    "plate_mm": 8
+  },
+  "kinematics": {
+    "stroke_min_mm": 0,
+    "stroke_max_mm": 80,
+    "close_angle_deg": -8.21321070173819,
+    "open_angle_deg": 34.84990457904648,
+    "height_range_mm": [
+      150,
+      165
+    ]
+  },
+  "drivetrain": {
+    "gear_module_mm": 1,
+    "gear_teeth": 32,
+    "center_distance_mm": 32,
+    "servo_envelope_mm": [
+      40,
+      20,
+      40
+    ],
+    "pressure_angle_deg": 20,
+    "self_locking": false,
+    "gear": {
+      "addendum_factor": 1,
+      "dedendum_factor": 1.25,
+      "backlash_mm": 0.14,
+      "width_mm": 7,
+      "web_clearance_mm": 0.6,
+      "front_pilot_length_mm": 4.8,
+      "link_thread_envelope_d_mm": 3.1,
+      "link_thread_depth_mm": 4,
+      "journal_d_mm": 7.98,
+      "key_across_flats_mm": 4.2,
+      "flank_samples": 12
+    },
+    "bearing": {
+      "designation": "688",
+      "id_mm": 8,
+      "od_mm": 16,
+      "width_mm": 5
+    },
+    "housing": {
+      "foot_width_mm": 66,
+      "foot_depth_mm": 52,
+      "foot_thickness_mm": 8,
+      "web_width_mm": 64,
+      "web_thickness_mm": 8,
+      "web_overlap_mm": 0.5,
+      "web_top_below_follower_axis_mm": 1,
+      "bridge_bottom_below_follower_axis_mm": 4,
+      "bridge_width_mm": 8,
+      "ear_radius_mm": 7,
+      "ear_thickness_mm": 6,
+      "shaft_relief_d_mm": 8.5,
+      "bearing_seat_d_mm": 16.1,
+      "servo_hole_d_mm": 3.1
+    },
+    "servo": {
+      "body_width_mm": 28,
+      "mount_thickness_mm": 3,
+      "mount_height_mm": 28,
+      "mount_half_pitch_mm": [17, 10],
+      "mount_clearance_d_mm": 3.3,
+      "shaft_offset_x_mm": -10,
+      "shaft_across_flats_mm": 4,
+      "shaft_projection_mm": 3.5
+    },
+    "fasteners": {
+      "flange": {
+        "designation": "ISO 4762 M6x20",
+        "shaft_d_mm": 6,
+        "length_mm": 20,
+        "head_d_mm": 10,
+        "head_height_mm": 6,
+        "socket_across_flats_mm": 5,
+        "socket_depth_mm": 3
+      },
+      "servo": {
+        "designation": "ISO 4762 M3x8",
+        "shaft_d_mm": 3,
+        "length_mm": 8,
+        "head_d_mm": 5.5,
+        "head_height_mm": 3,
+        "socket_across_flats_mm": 2.5,
+        "socket_depth_mm": 1.3
+      }
+    }
+  },
+  "dimensions": {
+    "link_length_mm": 56,
+    "link_thickness_mm": 5,
+    "link_width_mm": 12,
+    "drive_pivot_height_mm": 48,
+    "pivot_spacing_vertical_mm": 18,
+    "finger_pad_inset_mm": 8,
+    "tip_above_upper_pin_mm": 37,
+    "pockets_enabled": true,
+    "fillet_radius_mm": 2,
+    "finger_geometry": {
+      "inner_x_mm": -6,
+      "outer_x_mm": 9,
+      "lower_z_mm": -7,
+      "fork_side_clearance_mm": 0.1,
+      "fork_radial_clearance_mm": 2,
+      "pin_to_adjacent_slot_clearance_mm": 0.1,
+      "profile_chamfer_mm": 2,
+      "pad_seat_z_above_upper_pin_mm": [12, 34],
+      "pad_seat_depth_mm": 0.8,
+      "pad_width_mm": 22,
+      "pad_stop_clearance_mm": 0.15,
+      "pad_bondline_mm": 0.1,
+      "pad_groove_count": 2,
+      "pad_groove_width_mm": 1.2,
+      "pad_groove_depth_mm": 0.35,
+      "pocket_envelope": {
+        "z_above_upper_pin_mm": [14, 31],
+        "width_mm": 14,
+        "depth_from_outer_face_mm": 4
+      }
+    }
+  },
+  "materials": {
+    "structural": "6061-T6 (SS)",
+    "database": "english/sldmaterials/solidworks materials.sldmat",
+    "pins": "304 stainless steel",
+    "drivetrain_steel": "AISI 304",
+    "servo_housing": "ABS",
+    "bushings": "Bronze",
+    "pads": "TPU",
+    "pad_grade": "Elastollan 1185 A 10 U 000",
+    "pad_density_kg_m3": 1120,
+    "pad_material_reference": "https://download.basf.com/p1/8a8081ec96f843480197313c49910473/en/Elastollan%25C2%25AE_E_1185_A_10U000#page=1",
+    "density_kg_m3": 2700
+  },
+  "linkage": {
+    "link_end_overhang_mm": 6,
+    "pivot": {
+      "seat_d_mm": 8,
+      "bushing_od_mm": 8,
+      "bushing_id_mm": 5.04,
+      "bushing_length_mm": 5,
+      "pin_d_mm": 5,
+      "pin_length_mm": 12,
+      "pin_chamfer_mm": 0.25,
+      "pin_material_library_name": "AISI 304",
+      "bushing_material_library_name": "锡轴承青铜",
+      "bushing_material_database": "chinese-simplified/sldmaterials/solidworks materials.sldmat"
+    },
+    "gear_mount": {
+      "pilot_d_mm": 6,
+      "bolt_thread": "M3",
+      "bolt_clearance_d_mm": 3.2,
+      "bolt_centres_local_xy_mm": [[7, -3], [7, 3]],
+      "mating_face_local_z_mm": 0,
+      "mating_face_assembly_y_mm": 4
+    },
+    "driven_face_assembly_y_mm": 10,
+    "pocket": {
+      "x_start_mm": 18.5,
+      "x_end_mm": 45.5,
+      "width_mm": 5.6,
+      "depth_mm": 5.0
+    }
+  },
+  "load_cases": {
+    "grip_continuous_per_side_n": 40,
+    "grip_peak_per_side_n": 60,
+    "payload_kg": 2,
+    "shock_g": 2,
+    "vertical_design_total_n": 40
+  },
+  "mesh": {
+    "chord_mm": 0.01,
+    "angle_deg": 3
+  },
+  "part": {
+    "id": "base_mount_flange",
+    "category": "自制结构件",
+    "material_class": "喷砂银铝",
+    "solid_count": 1
+  },
+  "v2_features": {
+    "flange": {
+      "top_chamfer_mm": 1.5,
+      "kidney_r_in_mm": 18.5,
+      "kidney_r_out_mm": 31.5,
+      "kidney_center_angles_deg": [0, 180, 270],
+      "kidney_half_angle_deg": 11.5,
+      "flank_hole_angles_deg": [67.5, 112.5],
+      "flank_hole_pcd_mm": 52.0,
+      "flank_hole_d_mm": 7.0
+    },
+    "housing": {
+      "foot_waist_half_x_mm": 10.0,
+      "foot_waist_half_y_mm": 13.5,
+      "foot_corner_x_mm": 32.0,
+      "foot_corner_y_mm": 25.0,
+      "foot_corner_fillet_mm": 6.0,
+      "foot_waist_fillet_mm": 4.0,
+      "foot_side_pocket_x_mm": [24.5, 30.5],
+      "foot_side_pocket_y_mm": [4.0, 11.5],
+      "foot_side_pocket_depth_mm": 4.0,
+      "foot_side_pocket_fillet_mm": 1.8,
+      "web_shoulder_top_x_mm": 22.0,
+      "web_shoulder_knee_z_mm": 54.0,
+      "web_center_arch": {
+        "z_bottom_mm": 19.5,
+        "z_top_mm": 33.5,
+        "half_width_bottom_mm": 12.0,
+        "half_width_top_mm": 9.0,
+        "fillet_mm": 3.0
+      },
+      "web_upper_window": {
+        "x_half_mm": 3.8,
+        "z_bottom_mm": 40.5,
+        "z_top_mm": 55.5
+      },
+      "web_side_pockets": {
+        "x_inner_mm": 18.5,
+        "x_outer_mm": 28.5,
+        "z_bottom_mm": 19.5,
+        "z_top_mm": 31.5,
+        "fillet_mm": 2.5
+      },
+      "gusset": {
+        "x_inner_mm": 24.5,
+        "x_outer_mm": 31.5,
+        "z_bottom_mm": 15.5,
+        "z_top_mm": 28.5,
+        "y_front_mm": 2.0
+      },
+      "yoke": {
+        "center_half_height_mm": 3.8,
+        "concave_fillet_mm": 5.0,
+        "bridge_arch_bottom_mm": 62.5
+      }
+    },
+    "linkage": {
+      "end_radius_mm": 6.0,
+      "edge_chamfer_mm": 0.5,
+      "drive_slot": {
+        "x_start_mm": 18.5,
+        "x_end_mm": 45.5,
+        "width_mm": 5.6
+      },
+      "driven_slots": [
+        {
+          "x_start_mm": 10.5,
+          "x_end_mm": 26.0,
+          "width_mm": 5.6
+        },
+        {
+          "x_start_mm": 30.0,
+          "x_end_mm": 45.5,
+          "width_mm": 5.6
+        }
+      ]
+    },
+    "finger": {
+      "lower_heel_x_mm": 7.0,
+      "lower_chamfer_mm": 2.8,
+      "knee_y_mm": 22.0,
+      "knee_x_mm": 9.0,
+      "tip_bevel_y_mm": 53.0,
+      "tip_bevel_x_mm": 3.2,
+      "crown_outer_x_mm": 1.2,
+      "truss_windows": [
+        {
+          "points_xy_mm": [
+            [-2.8, 30.6],
+            [4.8, 30.6],
+            [3.2, 39.2],
+            [-2.8, 39.2]
+          ],
+          "radii_mm": [1.4, 1.4, 1.4, 1.4]
+        },
+        {
+          "points_xy_mm": [
+            [-2.8, 41.8],
+            [2.7, 41.8],
+            [0.8, 51.2],
+            [-2.8, 51.2]
+          ],
+          "radii_mm": [1.2, 1.2, 1.0, 1.2]
+        }
+      ],
+      "side_recess": {
+        "depth_mm": 2.2,
+        "points_xy_mm": [
+          [-3.4, 29.2],
+          [8.0, 29.2],
+          [5.0, 53.2],
+          [-3.4, 53.2]
+        ],
+        "radii_mm": [1.5, 1.5, 1.5, 1.5]
+      }
+    }
+  }
+}

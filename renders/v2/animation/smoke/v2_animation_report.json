@@ -1,0 +1,153 @@
+{
+  "version": "v2",
+  "configuration": "Working",
+  "manifest": "D:\\SW_JUNIOR\\project\\gripper_p2\\export\\v2\\manifest.json",
+  "params": "D:\\SW_JUNIOR\\project\\gripper_p2\\params\\v2\\baseline.json",
+  "config": "D:\\SW_JUNIOR\\project\\gripper_p2\\blender\\render_config.json",
+  "manifest_part_count": 40,
+  "loaded_part_count": 40,
+  "missing_parts": [],
+  "cycles": {
+    "blender_version": "4.5.9 LTS",
+    "engine": "CYCLES",
+    "active_backend": "OPTIX",
+    "active_devices": [
+      "NVIDIA GeForce RTX 4060 Laptop GPU"
+    ],
+    "denoiser": "OPTIX",
+    "samples": 16,
+    "resolution": [
+      640,
+      360
+    ],
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "material_audit": {
+    "audited_part_count": 40,
+    "missing_material_parts": [],
+    "pink_texture_issues": [],
+    "unmapped_classes": []
+  },
+  "kinematics_verification": {
+    "checked_configurations": [
+      "Working",
+      "Closed",
+      "Open"
+    ],
+    "part_count": 40,
+    "max_rotation_error": 5.828670879282072e-16,
+    "max_translation_error_mm": 3.6415315207705135e-14
+  },
+  "animation": {
+    "total_frames": 420,
+    "frame_step": 3,
+    "rendered_frame_count": 140,
+    "newly_rendered": 140,
+    "resumed_skipped": 0,
+    "render_elapsed_s": 29.08,
+    "floor_z_m": -0.0042,
+    "floor_clearance_min_mm": 0.2
+  },
+  "video": {
+    "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\v2_showcase_smoke.mp4",
+    "bytes": 684002,
+    "frame_count": 140,
+    "fps": 10,
+    "duration_s": 14.0,
+    "encode_elapsed_s": 0.82
+  },
+  "sampled_frames": [
+    {
+      "frame": 1,
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\frames\\frame_0001.png",
+      "bytes": 234712,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.87361,
+        "std_luma": 0.09858,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "frame": 61,
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\frames\\frame_0061.png",
+      "bytes": 232962,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.86334,
+        "std_luma": 0.12292,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "frame": 160,
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\frames\\frame_0160.png",
+      "bytes": 240622,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.86691,
+        "std_luma": 0.09652,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "frame": 214,
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\frames\\frame_0214.png",
+      "bytes": 236941,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.86987,
+        "std_luma": 0.0919,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "frame": 193,
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\frames\\frame_0193.png",
+      "bytes": 239951,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.86685,
+        "std_luma": 0.09764,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "frame": 334,
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\frames\\frame_0334.png",
+      "bytes": 231320,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.86307,
+        "std_luma": 0.07709,
+        "pink_pixels": 0
+      }
+    },
+    {
+      "frame": 418,
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\animation\\smoke\\frames\\frame_0418.png",
+      "bytes": 234788,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.87361,
+        "std_luma": 0.09858,
+        "pink_pixels": 0
+      }
+    }
+  ]
+}

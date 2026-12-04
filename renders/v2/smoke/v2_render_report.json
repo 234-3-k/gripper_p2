@@ -1,0 +1,51 @@
+{
+  "version": "v2",
+  "configuration": "Working",
+  "manifest": "D:\\SW_JUNIOR\\project\\gripper_p2\\export\\v2\\manifest.json",
+  "config": "D:\\SW_JUNIOR\\project\\gripper_p2\\blender\\render_config.json",
+  "manifest_part_count": 40,
+  "loaded_part_count": 40,
+  "missing_parts": [],
+  "cycles": {
+    "blender_version": "4.5.9 LTS",
+    "engine": "CYCLES",
+    "active_backend": "OPTIX",
+    "active_devices": [
+      "NVIDIA GeForce RTX 4060 Laptop GPU"
+    ],
+    "denoiser": "OPTIX",
+    "samples": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "material_audit": {
+    "audited_part_count": 40,
+    "missing_material_parts": [],
+    "pink_texture_issues": [],
+    "unmapped_classes": []
+  },
+  "shots": [
+    {
+      "shot": "hero",
+      "label": "主视角棚拍图",
+      "file": "D:\\SW_JUNIOR\\project\\gripper_p2\\renders\\v2\\smoke\\v2_hero.png",
+      "bytes": 233872,
+      "elapsed_s": 1.02,
+      "explode_factor": 0.0,
+      "translucent_part_ids": [],
+      "floor_z_m": -0.0042,
+      "image_stats": {
+        "width": 640,
+        "height": 360,
+        "sampled_pixels": 57600,
+        "mean_luma": 0.87373,
+        "std_luma": 0.09806,
+        "pink_pixels": 0
+      }
+    }
+  ]
+}

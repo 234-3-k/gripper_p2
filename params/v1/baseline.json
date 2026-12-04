@@ -1,0 +1,198 @@
+{
+  "version": "v1",
+  "interface": {
+    "flange_standard": "ISO 9409-1-50-4-M6",
+    "reference": "https://www.universal-robots.com/media/1828411/ur-product-factsheets-ur10e-06_2023-en-version-5-1-4-3.pdf",
+    "pcd_mm": 50,
+    "bolt_count": 4,
+    "bolt_phase_deg": 45,
+    "clearance_d_mm": 6.6,
+    "pin_d_mm": 6,
+    "pin_phase_deg": 90,
+    "pilot_d_mm": 31.47,
+    "pilot_height_mm": 2,
+    "bore_d_mm": 18,
+    "outer_d_mm": 70,
+    "plate_mm": 8
+  },
+  "kinematics": {
+    "stroke_min_mm": 0,
+    "stroke_max_mm": 80,
+    "close_angle_deg": -8.21321070173819,
+    "open_angle_deg": 34.84990457904648,
+    "height_range_mm": [
+      150,
+      165
+    ]
+  },
+  "drivetrain": {
+    "gear_module_mm": 1,
+    "gear_teeth": 32,
+    "center_distance_mm": 32,
+    "servo_envelope_mm": [
+      40,
+      20,
+      40
+    ],
+    "pressure_angle_deg": 20,
+    "self_locking": false,
+    "gear": {
+      "addendum_factor": 1,
+      "dedendum_factor": 1.25,
+      "backlash_mm": 0.14,
+      "width_mm": 7,
+      "web_clearance_mm": 0.6,
+      "front_pilot_length_mm": 4.8,
+      "link_thread_envelope_d_mm": 3.1,
+      "link_thread_depth_mm": 4,
+      "journal_d_mm": 7.98,
+      "key_across_flats_mm": 4.2,
+      "flank_samples": 12
+    },
+    "bearing": {
+      "designation": "688",
+      "id_mm": 8,
+      "od_mm": 16,
+      "width_mm": 5
+    },
+    "housing": {
+      "foot_width_mm": 66,
+      "foot_depth_mm": 52,
+      "foot_thickness_mm": 8,
+      "web_width_mm": 64,
+      "web_thickness_mm": 8,
+      "web_overlap_mm": 0.5,
+      "web_top_below_follower_axis_mm": 1,
+      "bridge_bottom_below_follower_axis_mm": 4,
+      "bridge_width_mm": 8,
+      "ear_radius_mm": 7,
+      "ear_thickness_mm": 6,
+      "shaft_relief_d_mm": 8.5,
+      "bearing_seat_d_mm": 16.1,
+      "servo_hole_d_mm": 3.1
+    },
+    "servo": {
+      "body_width_mm": 28,
+      "mount_thickness_mm": 3,
+      "mount_height_mm": 28,
+      "mount_half_pitch_mm": [17, 10],
+      "mount_clearance_d_mm": 3.3,
+      "shaft_offset_x_mm": -10,
+      "shaft_across_flats_mm": 4,
+      "shaft_projection_mm": 3.5
+    },
+    "fasteners": {
+      "flange": {
+        "designation": "ISO 4762 M6x20",
+        "shaft_d_mm": 6,
+        "length_mm": 20,
+        "head_d_mm": 10,
+        "head_height_mm": 6,
+        "socket_across_flats_mm": 5,
+        "socket_depth_mm": 3
+      },
+      "servo": {
+        "designation": "ISO 4762 M3x8",
+        "shaft_d_mm": 3,
+        "length_mm": 8,
+        "head_d_mm": 5.5,
+        "head_height_mm": 3,
+        "socket_across_flats_mm": 2.5,
+        "socket_depth_mm": 1.3
+      }
+    }
+  },
+  "dimensions": {
+    "link_length_mm": 56,
+    "link_thickness_mm": 5,
+    "link_width_mm": 12,
+    "drive_pivot_height_mm": 48,
+    "pivot_spacing_vertical_mm": 18,
+    "finger_pad_inset_mm": 8,
+    "tip_above_upper_pin_mm": 37,
+    "pockets_enabled": false,
+    "fillet_radius_mm": 2,
+    "finger_geometry": {
+      "inner_x_mm": -6,
+      "outer_x_mm": 9,
+      "lower_z_mm": -7,
+      "fork_side_clearance_mm": 0.1,
+      "fork_radial_clearance_mm": 2,
+      "pin_to_adjacent_slot_clearance_mm": 0.1,
+      "profile_chamfer_mm": 2,
+      "pad_seat_z_above_upper_pin_mm": [12, 34],
+      "pad_seat_depth_mm": 0.8,
+      "pad_width_mm": 22,
+      "pad_stop_clearance_mm": 0.15,
+      "pad_bondline_mm": 0.1,
+      "pad_groove_count": 2,
+      "pad_groove_width_mm": 1.2,
+      "pad_groove_depth_mm": 0.35,
+      "pocket_envelope": {
+        "z_above_upper_pin_mm": [14, 31],
+        "width_mm": 14,
+        "depth_from_outer_face_mm": 4
+      }
+    }
+  },
+  "materials": {
+    "structural": "6061-T6 (SS)",
+    "database": "english/sldmaterials/solidworks materials.sldmat",
+    "pins": "304 stainless steel",
+    "drivetrain_steel": "AISI 304",
+    "servo_housing": "ABS",
+    "bushings": "Bronze",
+    "pads": "TPU",
+    "pad_grade": "Elastollan 1185 A 10 U 000",
+    "pad_density_kg_m3": 1120,
+    "pad_material_reference": "https://download.basf.com/p1/8a8081ec96f843480197313c49910473/en/Elastollan%25C2%25AE_E_1185_A_10U000#page=1",
+    "density_kg_m3": 2700
+  },
+  "linkage": {
+    "link_end_overhang_mm": 6,
+    "pivot": {
+      "seat_d_mm": 8,
+      "bushing_od_mm": 8,
+      "bushing_id_mm": 5.04,
+      "bushing_length_mm": 5,
+      "pin_d_mm": 5,
+      "pin_length_mm": 12,
+      "pin_chamfer_mm": 0.25,
+      "pin_material_library_name": "AISI 304",
+      "bushing_material_library_name": "锡轴承青铜",
+      "bushing_material_database": "chinese-simplified/sldmaterials/solidworks materials.sldmat"
+    },
+    "gear_mount": {
+      "pilot_d_mm": 6,
+      "bolt_thread": "M3",
+      "bolt_clearance_d_mm": 3.2,
+      "bolt_centres_local_xy_mm": [[7, -3], [7, 3]],
+      "mating_face_local_z_mm": 0,
+      "mating_face_assembly_y_mm": 4
+    },
+    "driven_face_assembly_y_mm": 10,
+    "pocket": {
+      "x_start_mm": 21,
+      "x_end_mm": 41,
+      "width_mm": 6,
+      "depth_mm": 2
+    }
+  },
+  "load_cases": {
+    "grip_continuous_per_side_n": 40,
+    "grip_peak_per_side_n": 60,
+    "payload_kg": 2,
+    "shock_g": 2,
+    "vertical_design_total_n": 40
+  },
+  "mesh": {
+    "chord_mm": 0.01,
+    "angle_deg": 3
+  },
+  "part": {
+    "id": "base_mount_flange",
+    "category": "自制结构件",
+    "material_class": "喷砂银铝",
+    "solid_count": 1
+  }
+}

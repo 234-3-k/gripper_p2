@@ -1,0 +1,308 @@
+{
+  "version": "v1",
+  "solidworks_revision": "30.4.0",
+  "mesh_settings": {
+    "chord_mm": 0.01,
+    "angle_deg": 3
+  },
+  "linkage": {
+    "link_end_overhang_mm": 6,
+    "pivot": {
+      "seat_d_mm": 8,
+      "bushing_od_mm": 8,
+      "bushing_id_mm": 5.04,
+      "bushing_length_mm": 5,
+      "pin_d_mm": 5,
+      "pin_length_mm": 12,
+      "pin_chamfer_mm": 0.25,
+      "pin_material_library_name": "AISI 304",
+      "bushing_material_library_name": "锡轴承青铜",
+      "bushing_material_database": "chinese-simplified/sldmaterials/solidworks materials.sldmat"
+    },
+    "gear_mount": {
+      "pilot_d_mm": 6,
+      "bolt_thread": "M3",
+      "bolt_clearance_d_mm": 3.2,
+      "bolt_centres_local_xy_mm": [
+        [
+          7,
+          -3
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "mating_face_local_z_mm": 0,
+      "mating_face_assembly_y_mm": 4
+    },
+    "driven_face_assembly_y_mm": 10,
+    "pocket": {
+      "x_start_mm": 21,
+      "x_end_mm": 41,
+      "width_mm": 6,
+      "depth_mm": 2
+    }
+  },
+  "nominal_pivot_running_clearance_mm": 0.04,
+  "manifest_placement": "Representative right-side parts at 0 degrees. Local +Z along assembly +Y.",
+  "parts": {
+    "drive_link": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.009692211598491172,
+      "material": "6061-T6 (SS)",
+      "body_bounds_mm": [
+        [
+          -6.0,
+          -6.0,
+          0.0
+        ],
+        [
+          62.0,
+          6.000000000000001,
+          5.0
+        ]
+      ],
+      "cylinder_axes_xy_d_mm": [
+        [
+          -4.0,
+          -4.0,
+          4.0
+        ],
+        [
+          60.0,
+          -4.0,
+          4.000000000000002
+        ],
+        [
+          60.0,
+          4.0,
+          4.000000000000002
+        ],
+        [
+          -4.0,
+          4.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          6.0
+        ],
+        [
+          7.0,
+          -3.0,
+          3.1999999999999997
+        ],
+        [
+          7.0,
+          3.0,
+          3.1999999999999997
+        ],
+        [
+          56.0,
+          0.0,
+          7.999999999999993
+        ]
+      ],
+      "conical_faces": 0,
+      "volume_mm3": 3589.7079994411747,
+      "pivot_center_distance_mm": 56.0,
+      "pockets_enabled": false,
+      "mesh": {
+        "triangles": 2428,
+        "bounds_mm": [
+          [
+            -6.0,
+            -6.0,
+            0.0
+          ],
+          [
+            62.0,
+            6.0,
+            5.0
+          ]
+        ]
+      }
+    },
+    "driven_link": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.00961247797694306,
+      "material": "6061-T6 (SS)",
+      "body_bounds_mm": [
+        [
+          -6.0,
+          -6.0,
+          0.0
+        ],
+        [
+          62.0,
+          6.000000000000001,
+          5.0
+        ]
+      ],
+      "cylinder_axes_xy_d_mm": [
+        [
+          -4.0,
+          -4.0,
+          4.0
+        ],
+        [
+          60.0,
+          -4.0,
+          4.000000000000002
+        ],
+        [
+          60.0,
+          4.0,
+          4.000000000000002
+        ],
+        [
+          -4.0,
+          4.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.0
+        ],
+        [
+          56.0,
+          0.0,
+          7.999999999999993
+        ]
+      ],
+      "conical_faces": 0,
+      "volume_mm3": 3560.17702849743,
+      "pivot_center_distance_mm": 56.0,
+      "pockets_enabled": false,
+      "mesh": {
+        "triangles": 1460,
+        "bounds_mm": [
+          [
+            -6.0,
+            -6.0,
+            0.0
+          ],
+          [
+            62.0,
+            6.0,
+            5.0
+          ]
+        ]
+      }
+    },
+    "pivot_pin": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 30,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.001877363409907701,
+      "material": "AISI 304",
+      "body_bounds_mm": [
+        [
+          -2.5,
+          -2.5,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          12.0
+        ]
+      ],
+      "cylinder_axes_xy_d_mm": [
+        [
+          0.0,
+          0.0,
+          5.0
+        ]
+      ],
+      "conical_faces": 2,
+      "volume_mm3": 234.6704262384626,
+      "mesh": {
+        "triangles": 960,
+        "bounds_mm": [
+          [
+            -2.5,
+            -2.5,
+            0.0
+          ],
+          [
+            2.5,
+            2.5,
+            12.0
+          ]
+        ]
+      }
+    },
+    "pivot_bushing": {
+      "sketches": {
+        "草图1": 3
+      },
+      "features_checked": 29,
+      "errors": 0,
+      "warnings": 0,
+      "solid_count": 1,
+      "mass_kg": 0.0012580771675083232,
+      "material": "锡轴承青铜",
+      "body_bounds_mm": [
+        [
+          -4.0,
+          -4.0,
+          0.0
+        ],
+        [
+          4.0,
+          4.0,
+          5.0
+        ]
+      ],
+      "cylinder_axes_xy_d_mm": [
+        [
+          0.0,
+          0.0,
+          8.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.04
+        ]
+      ],
+      "conical_faces": 0,
+      "volume_mm3": 151.5755623504004,
+      "mesh": {
+        "triangles": 960,
+        "bounds_mm": [
+          [
+            -4.0,
+            -4.0,
+            0.0
+          ],
+          [
+            4.0,
+            4.0,
+            5.0
+          ]
+        ]
+      }
+    }
+  }
+}
